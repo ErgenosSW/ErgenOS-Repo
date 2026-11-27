@@ -35,7 +35,7 @@ system.
 ## ErgenOS 1.3 package status
 
 - ErgenPac 1.0.1-3: optional Gaming catalog and Gaming Check integration.
-- ErgenCTL 1.1.0.dev-13: diagnostics, recovery and Gaming Check.
+- ErgenCTL 1.1.0.dev-14: diagnostics, recovery and Gaming Check.
 - ErgenOS Welcome 1.0.3-1: redesigned portal and language-aware project resources.
 - Optional ErgenOS Secure Boot 0.2.0.dev-6: existing signed-boot recovery backend.
 - Optional ErgenProton-WoW 0.2.0-1: WoW-focused compatibility tool, not installed

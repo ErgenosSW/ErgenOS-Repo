@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-28 - ErgenCTL bootloader fix
+
+- Add ErgenCTL 1.1.0.dev-14 with automatic refresh of the normal and firmware-fallback GRUB EFI loaders.
+
 ## 2026-11-01 - Optional ErgenProton-WoW package
 
 - Add signed `ergenproton-wow 0.2.0-1` metadata to the Pacman repository.
