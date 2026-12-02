@@ -3,3 +3,15 @@ x86_64/*.old
 x86_64/*.old.sig
 x86_64/ergenproton-wow-0.2.0-1-x86_64.pkg.tar.zst
 x86_64/ergenproton-wow-0.2.0-1-x86_64.pkg.tar.zst.sig
+x86_64/cachyos-eac-grub-hook-1-1-any.pkg.tar.zst
+x86_64/cachyos-eac-grub-hook-1-1-any.pkg.tar.zst.sig
+x86_64/cachyos-eac-signing-key-1-2-any.pkg.tar.zst
+x86_64/cachyos-eac-signing-key-1-2-any.pkg.tar.zst.sig
+x86_64/ergenos-eac-tools-0.1.0-1-any.pkg.tar.zst
+x86_64/ergenos-eac-tools-0.1.0-1-any.pkg.tar.zst.sig
+x86_64/linux-cachyos-eac-7.3.5-2-x86_64.pkg.tar.zst
+x86_64/linux-cachyos-eac-7.3.5-2-x86_64.pkg.tar.zst.sig
+x86_64/linux-cachyos-eac-nvidia-open-7.3.5-2-x86_64.pkg.tar.zst
+x86_64/linux-cachyos-eac-nvidia-open-7.3.5-2-x86_64.pkg.tar.zst.sig
+x86_64/systemd-boot-cachyos-signed-262.2_1-1-x86_64.pkg.tar.zst
+x86_64/systemd-boot-cachyos-signed-262.2_1-1-x86_64.pkg.tar.zst.sig

@@ -11,12 +11,15 @@ import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "remote-packages.json"
-ALLOWED_URL = "https://github.com/ErgenosSW/ErgenProton-WoW/releases/download/"
+ALLOWED_URLS = (
+    "https://github.com/ErgenosSW/ErgenProton-WoW/releases/download/",
+    "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/",
+)
 SHA256 = re.compile(r"[0-9a-f]{64}")
 
 
 def fetch(url: str, destination: Path, expected_size: int, expected_hash: str) -> None:
-    if not url.startswith(ALLOWED_URL):
+    if not url.startswith(ALLOWED_URLS):
         raise SystemExit(f"Untrusted package URL: {url}")
     if destination.name != Path(url).name or not SHA256.fullmatch(expected_hash):
         raise SystemExit(f"Invalid manifest entry: {destination.name}")

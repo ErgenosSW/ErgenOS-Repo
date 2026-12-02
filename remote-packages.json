@@ -10,6 +10,66 @@
       "signature_url": "https://github.com/ErgenosSW/ErgenProton-WoW/releases/download/v0.2.0/ergenproton-wow-0.2.0-1-x86_64.pkg.tar.zst.sig",
       "signature_size": 119,
       "signature_sha256": "53df8535046ed50d576b60a8b316f05767bc5073c38a9380a67eab2afc5442f3"
+    },
+    {
+      "filename": "cachyos-eac-grub-hook-1-1-any.pkg.tar.zst",
+      "url": "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/eac-7.3.5-2/cachyos-eac-grub-hook-1-1-any.pkg.tar.zst",
+      "size": 3299,
+      "sha256": "48eba60ff888fe5ccee6325fb0ca1602ed27a7cd92968023cbd951b36e2352dc",
+      "signature": "cachyos-eac-grub-hook-1-1-any.pkg.tar.zst.sig",
+      "signature_url": "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/eac-7.3.5-2/cachyos-eac-grub-hook-1-1-any.pkg.tar.zst.sig",
+      "signature_size": 119,
+      "signature_sha256": "73e3776601019bf010921ee755fe4c4bddf583e930add9aa4c7523757ec5b622"
+    },
+    {
+      "filename": "cachyos-eac-signing-key-1-2-any.pkg.tar.zst",
+      "url": "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/eac-7.3.5-2/cachyos-eac-signing-key-1-2-any.pkg.tar.zst",
+      "size": 25931,
+      "sha256": "aa7af8efed0ac20818a0fc423221507242376abab3249bac41524ddf3b4bc48d",
+      "signature": "cachyos-eac-signing-key-1-2-any.pkg.tar.zst.sig",
+      "signature_url": "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/eac-7.3.5-2/cachyos-eac-signing-key-1-2-any.pkg.tar.zst.sig",
+      "signature_size": 119,
+      "signature_sha256": "d7d4ce3156d9f09cd991df79239842c6ca877a216aa5801d4d2174e28e21b2f2"
+    },
+    {
+      "filename": "ergenos-eac-tools-0.1.0-1-any.pkg.tar.zst",
+      "url": "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/eac-7.3.5-2/ergenos-eac-tools-0.1.0-1-any.pkg.tar.zst",
+      "size": 28942,
+      "sha256": "7960ba04acdb558e4576f9f054f0e1661bad3b8c98fb8b0ed735cd2f50af3227",
+      "signature": "ergenos-eac-tools-0.1.0-1-any.pkg.tar.zst.sig",
+      "signature_url": "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/eac-7.3.5-2/ergenos-eac-tools-0.1.0-1-any.pkg.tar.zst.sig",
+      "signature_size": 119,
+      "signature_sha256": "500ee13093dca8b12af851d832c31d4745bb8f4a30fdb93eb326acd6f2914dd2"
+    },
+    {
+      "filename": "linux-cachyos-eac-7.3.5-2-x86_64.pkg.tar.zst",
+      "url": "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/eac-7.3.5-2/linux-cachyos-eac-7.3.5-2-x86_64.pkg.tar.zst",
+      "size": 160513377,
+      "sha256": "8b93e82525ec6e6757d6b1d8fb22c61b4709fbb6239aea99117e9df992078bf9",
+      "signature": "linux-cachyos-eac-7.3.5-2-x86_64.pkg.tar.zst.sig",
+      "signature_url": "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/eac-7.3.5-2/linux-cachyos-eac-7.3.5-2-x86_64.pkg.tar.zst.sig",
+      "signature_size": 119,
+      "signature_sha256": "053741ccee773e78349ae272861e41c513e6ad05d7c51651fa484d3d0e696689"
+    },
+    {
+      "filename": "linux-cachyos-eac-nvidia-open-7.3.5-2-x86_64.pkg.tar.zst",
+      "url": "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/eac-7.3.5-2/linux-cachyos-eac-nvidia-open-7.3.5-2-x86_64.pkg.tar.zst",
+      "size": 9493243,
+      "sha256": "1e253cdfbd848d04c52e69bbf2079f364088ea8179bf716dc54ffe3ce9d365be",
+      "signature": "linux-cachyos-eac-nvidia-open-7.3.5-2-x86_64.pkg.tar.zst.sig",
+      "signature_url": "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/eac-7.3.5-2/linux-cachyos-eac-nvidia-open-7.3.5-2-x86_64.pkg.tar.zst.sig",
+      "signature_size": 119,
+      "signature_sha256": "adf2a2e30e5addcb904e3b1891163c81b7078dbbd081322104a487331f00c9f4"
+    },
+    {
+      "filename": "systemd-boot-cachyos-signed-262.2_1-1-x86_64.pkg.tar.zst",
+      "url": "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/eac-7.3.5-2/systemd-boot-cachyos-signed-262.2_1-1-x86_64.pkg.tar.zst",
+      "size": 103982,
+      "sha256": "5553a8bf9a99c9d92414414e9914fb035608aebf009c379af0d367257aadfca6",
+      "signature": "systemd-boot-cachyos-signed-262.2_1-1-x86_64.pkg.tar.zst.sig",
+      "signature_url": "https://github.com/ErgenosSW/ErgenOS-Repo/releases/download/eac-7.3.5-2/systemd-boot-cachyos-signed-262.2_1-1-x86_64.pkg.tar.zst.sig",
+      "signature_size": 119,
+      "signature_sha256": "e295d574b2eb0edf271086e613ebd60d0d8137be90def5826474cd2a51a62267"
     }
   ]
 }
